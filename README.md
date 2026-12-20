@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on: My portfolio & various personal projects
+- 🌱 I’m currently learning: backend (Node.JS/Express/MongoDB/Mongoose/TypeScript/Zod)
+- 💬 Ask me about: WordPress taxonomies
